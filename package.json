@@ -1,0 +1,37 @@
+{
+  "name": "pedidos_jitterbit",
+  "version": "1.0.0",
+  "description": "API para o desafio técnico da Jitterbit - Analista JavaScript",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "jitterbit",
+    "api",
+    "node",
+    "mongodb"
+  ],
+  "author": "Seu Nome",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "7.1",
+    "mongoose": "^7.8.9",
+    "swagger-ui-express": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daviferreira-dev/pedidos_jitterbit.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/daviferreira-dev/pedidos_jitterbit/issues"
+  },
+  "homepage": "https://github.com/daviferreira-dev/pedidos_jitterbit#readme"
+}

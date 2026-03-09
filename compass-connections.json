@@ -1,0 +1,26 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "ea4cdada-c810-499d-99bb-3bc61d3243a7",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1773086681796"
+        }
+      },
+      "favorite": {
+        "name": "cluster0.h58ai72.mongodb.net"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb+srv://admin:jitterbit123@cluster0.h58ai72.mongodb.net/?appName=Cluster0",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    }
+  ]
+}
