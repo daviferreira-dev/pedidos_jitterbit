@@ -1,8 +1,3 @@
-Instalar dependências:
-
-Configurar variáveis de ambiente:
-Crie um arquivo .env na raiz e adicione sua MONGO_URI e JWT_SECRET.
-
 Rodar a aplicação:
 
 📍 Endpoints Principais
